@@ -14,6 +14,12 @@ app.get("/",(req,res)=>{
     res.send("API is running");
 })
 
+//mongoDB connection
+mongoose.connect(process.env.MONGO_URI)
+  .then(() => console.log("MongoDB Connected"))
+  .catch((err) => console.log(err));
+
+
 
 // start server
 app.listen(5000,()=>{
