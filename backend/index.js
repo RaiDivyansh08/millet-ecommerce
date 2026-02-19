@@ -1,31 +1,35 @@
-const express= require("express");
-const mongoose= require("mongoose");
-const cors= require("cors");
+const express = require("express");
+const cors = require("cors");
 require("dotenv").config();
+const connectDB = require("./config/db");
+const productRoutes = require("./routes/productRoutes");
+const app = express();
 
-const app=express();
+
+//database connection
+connectDB();
+
 
 //middleware
 app.use(cors());
+
 app.use(express.json());
-//
-const productRoutes =require("./routes/productRoutes");
-app.use("/api/products",productRoutes);
+
+app.use("/api/products", productRoutes);
+
+
 //test route
-app.get("/",(req,res)=>{
+
+app.get("/", (req, res) => {
     res.send("API is running");
 })
 
-//mongoDB connection
-mongoose.connect(process.env.MONGO_URI)
-  .then(() => console.log("MongoDB Connected"))
-  .catch((err) => console.log(err));
 
 
 
 // start server
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT,()=>{
+app.listen(PORT, () => {
     console.log(`Server is running on port ${PORT}`);
 });
