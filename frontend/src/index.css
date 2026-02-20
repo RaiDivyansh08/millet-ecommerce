@@ -1,0 +1,104 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2e7d32;
+  color: white;
+  padding: 10px 30px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu li {
+  cursor: pointer;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 30px;
+  background: white;
+  color: black;
+  list-style: none;
+  padding: 10px;
+  border-radius: 5px;
+  min-width: 120px;
+}
+
+.dropdown-menu li {
+  padding: 6px;
+}
+
+.dropdown-menu li:hover {
+  background: #f2f2f2;
+}
+
+/* Search */
+.search {
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* Auth */
+.auth button {
+  padding: 6px 12px;
+  border: none;
+  background: white;
+  color: #2e7d32;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.profile {
+  font-weight: bold;
+}
+
+/* Menu Icon */
+.menu-icon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 250px;
+  height: 100vh;
+  background: #2e7d32;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.close {
+  text-align: right;
+  cursor: pointer;
+  font-size: 20px;
+}
